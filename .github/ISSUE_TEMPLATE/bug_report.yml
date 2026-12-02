@@ -1,0 +1,61 @@
+name: Report a problem
+description: Something in Clawd Island doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Issues here are public: please leave out license keys, prompts, file paths and anything else private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does Claude Code run?
+      multiple: true
+      options:
+        - Terminal
+        - iTerm2
+        - Ghostty
+        - Warp
+        - tmux
+        - VS Code or Cursor
+        - JetBrains
+        - Claude app
+        - Something else
+  - type: input
+    id: version
+    attributes:
+      label: Clawd Island version
+      description: Settings › About shows it. Report a problem… fills it in.
+      placeholder: 1.0.0 (71)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "27.2"
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      placeholder: Mac16,7
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots or anything else
+      description: A screenshot of the island helps a lot. Drag it in here.
